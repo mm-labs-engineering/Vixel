@@ -2,10 +2,9 @@
   "name": "Vixel",
   "short_name": "Vixel",
   "description": "Audio-reactive 3D vector field visualization",
-  "start_url": "/",
+  "start_url": "/Vixel/",
   "display": "standalone",
-  "background_color": "#0b0f17",
-  "theme_color": "#0b0f17",
+  "background_color": "#0d0d0d",
+  "theme_color": "#0d0d0d",
   "icons": []
 }
-

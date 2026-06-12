@@ -4,7 +4,7 @@ import { cpSync, existsSync, readFileSync, writeFileSync, mkdirSync } from 'fs';
 import { execSync } from 'child_process';
 
 export default defineConfig({
-  base: './',
+  base: process.env.NODE_ENV === 'production' ? '/Vixel/' : './',
   build: {
     outDir: 'dist',
     assetsDir: 'assets',

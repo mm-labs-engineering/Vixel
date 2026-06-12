@@ -7,7 +7,7 @@ GitHub Pages deployment guide.
 ## Current Setup
 
 **Auto-deploy on push to `main`**  
-**URL:** `https://obetta.github.io/Vixel/`  
+**URL:** `https://mm-labs-engineering.github.io/Vixel/`
 **Branch:** `gh-pages` (auto-created)  
 **Build:** `./dist`
 

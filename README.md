@@ -1,21 +1,25 @@
 # Vixel
 
-Audio-reactive 3D vector field visualization. Real-time frequency analysis → particle animations.
+Audio-reactive 3D vector field visualization. Real-time frequency analysis drives particle motion at 60 FPS.
 
-**Tech:** Three.js + Web Audio API | **Modules:** 28 across 5 subsystems | **Performance:** 60 FPS @ 1600 particles
+Part of [Millimeter Labs](https://labs.40millimeter.com/products/vixel).
+
+**Tech:** Three.js + Web Audio API | **Performance:** 60 FPS @ 1600 particles
+
+**Live demo:** https://mm-labs-engineering.github.io/Vixel/
 
 ---
 
 ## Quick Start
 
 ```bash
-git clone [repo-url]
+git clone git@github.com-mm-labs:mm-labs-engineering/Vixel.git
 cd Vixel
-python -m http.server 8000  # or: npx serve .
-open http://localhost:8000
+npm install
+npm run dev
 ```
 
-Drag & drop audio/video OR click "Start Microphone" → visualize immediately.
+Open http://localhost:3000. Drop audio or video, or use the microphone.
 
 ---
 
@@ -33,9 +37,8 @@ Drag & drop audio/video OR click "Start Microphone" → visualize immediately.
 - **[ARCHITECTURE.md](./ARCHITECTURE.md)** - Pipeline, modules, data flow
 - **[CHANGELOG.md](./CHANGELOG.md)** - Version history
 - **[DEPLOYMENT.md](./DEPLOYMENT.md)** - GitHub Pages setup
-- **[NEXT_STEPS.md](./NEXT_STEPS.md)** - Roadmap & improvements
+- **[NEXT_STEPS.md](./NEXT_STEPS.md)** - Roadmap and improvements
 
 ---
 
 **License:** MIT
-
