@@ -1,12 +1,12 @@
-/* Dark minimal gradient theme */
+/* Millimeter Labs · Vixel product theme */
 :root {
-  --bg0: #0b0f17;
-  --bg1: #0e1420;
-  --fg: #cdd6f4;
-  --muted: #98a2b3;
-  --accent: #7dd3fc;
-  --accent2: #a78bfa;
-  --card: rgba(255,255,255,0.04);
+  --bg0: #0d0d0d;
+  --bg1: #141414;
+  --fg: #e5e7eb;
+  --muted: rgba(255, 255, 255, 0.55);
+  --accent: #e879f9;
+  --accent2: #c026d3;
+  --card: rgba(255,255,255,0.03);
   --cardBorder: rgba(255,255,255,0.08);
 }
 
@@ -15,7 +15,7 @@ html, body { height: 100%; }
 body {
   margin: 0;
   color: var(--fg);
-  background: radial-gradient(1200px 800px at 70% 20%, var(--bg1), var(--bg0));
+  background: var(--bg0);
   font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
 }
 
@@ -47,6 +47,23 @@ body.right-nav-collapsed .top-nav {
   font-size: 18px;
   flex: 1;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.labs-studio-link {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-family: ui-monospace, monospace;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.labs-studio-link:hover {
+  color: var(--accent);
 }
 
 .header-controls {
